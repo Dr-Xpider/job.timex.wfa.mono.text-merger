@@ -1,0 +1,59 @@
+2025-04-24 11:50:30 - Time Check Passed - 14:09:00
+2025-04-24 11:50:30 - Time Check Passed - 11:00:00
+2025-04-24 11:50:30 - Time Check Passed - 11:30:00
+2025-04-24 11:50:30 - Time Check Passed - 12:30:00
+2025-04-24 11:54:36 - Time Check Passed - 14:09:00
+2025-04-24 11:54:36 - Time Check Passed - 11:00:00
+2025-04-24 11:54:36 - Time Check Passed - 11:30:00
+2025-04-24 11:54:36 - Time Check Passed - 12:30:00
+2025-04-24 11:56:05 - Time Check Passed - 14:09:00
+2025-04-24 11:56:05 - Time Check Passed - 11:00:00
+2025-04-24 11:56:05 - Time Check Passed - 11:30:00
+2025-04-24 11:56:05 - Time Check Passed - 12:30:00
+2025-04-24 11:58:12 - Time Check Passed - 14:09:00
+2025-04-24 11:58:12 - Time Check Passed - 11:00:00
+2025-04-24 11:58:12 - Time Check Passed - 11:30:00
+2025-04-24 11:58:12 - Time Check Passed - 12:30:00
+2025-04-24 11:58:14 - File Detected => 1.txt Transferred and Source Not Deleted
+2025-04-24 11:58:14 - File Detected => 2.txt Transferred and Source Not Deleted
+2025-04-24 11:58:14 - File Detected => 3.txt Transferred and Source Not Deleted
+2025-04-24 11:58:14 - File Detected => 4.txt Transferred and Source Not Deleted
+2025-04-24 17:25:40 - Time Check Passed - 14:09:00
+2025-04-24 17:25:40 - Time Check Passed - 11:00:00
+2025-04-24 17:25:40 - Time Check Passed - 11:30:00
+2025-04-24 17:25:40 - Time Check Passed - 12:30:00
+2025-04-24 17:25:58 - File Detected => CUSTOMER.txt Transferred and Source Not Deleted
+2025-04-24 17:25:58 - File Detected => MATSCHED.txt Transferred and Source Not Deleted
+2025-04-24 17:25:58 - File Detected => MATSTOCK_DELIVERIES.txt Transferred and Source Not Deleted
+2025-04-24 17:25:58 - File Detected => OMAT.txt Transferred and Source Not Deleted
+2025-04-24 17:25:58 - File Detected => ORDER.txt Transferred and Source Not Deleted
+2025-04-24 17:25:58 - File Detected => PRODUCT.txt Transferred and Source Not Deleted
+2025-04-24 17:25:58 - File Detected => ORDER(Kit).TXT Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => CUSTOMER.txt Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => MATSCHED.txt Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => MATSTOCK_DELIVERIES.txt Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => OMAT.txt Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => ORDER.txt Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => PRODUCT.txt Transferred and Source Not Deleted
+2025-04-24 17:25:59 - File Detected => ORDER(Kit).TXT Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => CUSTOMER.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => MATSCHED.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => MATSTOCK_DELIVERIES.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => OMAT.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => ORDER.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => PRODUCT.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => ORDER(Kit).TXT Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => CUSTOMER.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => MATSCHED.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => MATSTOCK_DELIVERIES.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => OMAT.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => ORDER.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => PRODUCT.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => ORDER(Kit).TXT Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => CUSTOMER.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => MATSCHED.txt Transferred and Source Not Deleted
+2025-04-24 17:26:00 - File Detected => MATSTOCK_DELIVERIES.txt Transferred and Source Not Deleted
+2025-04-24 17:26:01 - File Detected => OMAT.txt Transferred and Source Not Deleted
+2025-04-24 17:26:01 - File Detected => ORDER.txt Transferred and Source Not Deleted
+2025-04-24 17:26:01 - File Detected => PRODUCT.txt Transferred and Source Not Deleted
+2025-04-24 17:26:01 - File Detected => ORDER(Kit).TXT Transferred and Source Not Deleted

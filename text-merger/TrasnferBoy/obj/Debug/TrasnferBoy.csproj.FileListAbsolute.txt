@@ -1,0 +1,10 @@
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\bin\Debug\TrasnferBoy.exe.config
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\bin\Debug\TrasnferBoy.exe
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\bin\Debug\TrasnferBoy.pdb
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.csproj.AssemblyReference.cache
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.frmMain.resources
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.Properties.Resources.resources
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.csproj.GenerateResource.cache
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.csproj.CoreCompileInputs.cache
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.exe
+D:\PROJECTS\TEXT-MERGE\TrasnferBoy\obj\Debug\TrasnferBoy.pdb
